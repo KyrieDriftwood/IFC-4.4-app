@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>IFC 4.4</title>
+    <script type="module" crossorigin src="./assets/index-DfOzDr6N.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-t3GqXog7.css">
+  </head>
+  <body>
+    <header>
+      <span class="brand-mark" aria-hidden="true">4.4</span>
+      <h1>IFC 4.4</h1>
+      <label class="file-button">
+        Öppna linjeföring
+        <input id="files" type="file" accept=".xml" multiple />
+      </label>
+    </header>
+    <div id="messages" role="alert"></div>
+    <main>
+      <nav class="panel" aria-label="Projektets innehåll">
+        <div id="tree" aria-label="Projektets innehåll"></div>
+      </nav>
+      <section class="panel" aria-label="Modellvy">
+        <canvas id="view" aria-label="Linjeföringar"></canvas>
+        <p id="hint">Öppna en LandXML-fil (.xml) eller släpp den här.</p>
+      </section>
+      <aside id="inspector" class="panel" aria-label="Det markerade"></aside>
+    </main>
+    <dialog id="question" aria-labelledby="question-text">
+      <form method="dialog">
+        <p id="question-text"></p>
+        <div>
+          <button value="replace">Ersätt</button>
+          <button value="add">Lägg till</button>
+          <button value="">Avbryt</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

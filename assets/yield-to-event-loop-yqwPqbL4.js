@@ -1,0 +1,1 @@
+function e(){return typeof MessageChannel>`u`?t():new Promise(e=>{let t=new MessageChannel;t.port1.onmessage=()=>{t.port1.close(),t.port2.close(),e()},t.port2.postMessage(null)})}function t(){return new Promise(e=>setTimeout(e,0))}function n(){return typeof document<`u`&&document.visibilityState===`hidden`?e():t()}export{e as n,n as t};

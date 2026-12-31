@@ -5,23 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" href="data:," />
     <title>IFC 4.4</title>
-    <script type="module" crossorigin src="./assets/index-BAxCpJLh.js"></script>
+    <script type="module" crossorigin src="./assets/index-BKaN26HV.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/dist-v2s0xfGp.js">
     <link rel="modulepreload" crossorigin href="./assets/preload-helper-Tajvzt7p.js">
     <link rel="modulepreload" crossorigin href="./assets/scene-batch-upload-Tfj7UAKI.js">
     <link rel="modulepreload" crossorigin href="./assets/math-BL37HGTG.js">
     <link rel="modulepreload" crossorigin href="./assets/gaussian-errors-ChuVCH-z.js">
     <link rel="modulepreload" crossorigin href="./assets/yield-to-event-loop-yqwPqbL4.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-CxU2S_JZ.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-B2URzh9j.css">
   </head>
   <body>
     <header>
       <span class="brand-mark" aria-hidden="true">4.4</span>
       <h1>IFC 4.4</h1>
       <label class="file-button">
-        Öppna linjeföring
-        <input id="files" type="file" accept=".xml" multiple />
+        Öppna fil
+        <input id="files" type="file" accept=".xml,.ifc" multiple />
       </label>
+      <button id="save" class="file-button" type="button">Spara IFC</button>
     </header>
     <div id="messages" role="alert"></div>
     <main>
@@ -31,7 +32,7 @@
       <section class="panel" aria-label="Modellvy">
         <canvas id="view" aria-label="Linjeföringar"></canvas>
         <div id="middle" hidden></div>
-        <p id="hint">Öppna en LandXML-fil (.xml) eller släpp den här.</p>
+        <p id="hint">Öppna en linjeföring (.xml) eller en IFC-fil (.ifc), eller släpp den här.</p>
       </section>
       <aside id="inspector" class="panel" aria-label="Det markerade"></aside>
     </main>
